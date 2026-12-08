@@ -1,0 +1,14 @@
+C:\Users\RC_Student_lab\source\repos\UserRegistrationApp1\obj\Debug\UserRegistrationApp1.csproj.AssemblyReference.cache
+C:\Users\RC_Student_lab\source\repos\UserRegistrationApp1\obj\Debug\MainWindow.g.cs
+C:\Users\RC_Student_lab\source\repos\UserRegistrationApp1\obj\Debug\App.g.cs
+C:\Users\RC_Student_lab\source\repos\UserRegistrationApp1\obj\Debug\UserRegistrationApp1_MarkupCompile.cache
+C:\Users\RC_Student_lab\source\repos\UserRegistrationApp1\bin\Debug\UserRegistrationApp1.exe.config
+C:\Users\RC_Student_lab\source\repos\UserRegistrationApp1\bin\Debug\UserRegistrationApp1.exe
+C:\Users\RC_Student_lab\source\repos\UserRegistrationApp1\bin\Debug\UserRegistrationApp1.pdb
+C:\Users\RC_Student_lab\source\repos\UserRegistrationApp1\obj\Debug\MainWindow.baml
+C:\Users\RC_Student_lab\source\repos\UserRegistrationApp1\obj\Debug\UserRegistrationApp1.g.resources
+C:\Users\RC_Student_lab\source\repos\UserRegistrationApp1\obj\Debug\UserRegistrationApp1.Properties.Resources.resources
+C:\Users\RC_Student_lab\source\repos\UserRegistrationApp1\obj\Debug\UserRegistrationApp1.csproj.GenerateResource.cache
+C:\Users\RC_Student_lab\source\repos\UserRegistrationApp1\obj\Debug\UserRegistrationApp1.csproj.CoreCompileInputs.cache
+C:\Users\RC_Student_lab\source\repos\UserRegistrationApp1\obj\Debug\UserRegistrationApp1.exe
+C:\Users\RC_Student_lab\source\repos\UserRegistrationApp1\obj\Debug\UserRegistrationApp1.pdb
